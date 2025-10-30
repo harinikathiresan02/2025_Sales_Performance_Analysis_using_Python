@@ -68,11 +68,16 @@ Key Factors: Change in customer spending & product dependency
 
 ---
 
+
+💡 Impact
+
+Transformed raw sales data into actionable insights using Python-based analytics, enabling strategic recommendations to recover AOV decline and improve overall revenue trends.
+
+
+---
+
 Author
 
 Harini Kathiresan
 Aspiring Data Analyst | Python, SQL, Power BI
 Gmail : harinikathiresan02@gmail.com
-💡 Impact
-
-Transformed raw sales data into actionable insights using Python-based analytics, enabling strategic recommendations to recover AOV decline and improve overall revenue trends.
